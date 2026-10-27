@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Speech-to-text vocabulary per language**: the built-in home-automation words sent as `context_bias` were French for every language. They now follow the assistant's language, also when Voxtral detects the spoken one: French, English and Czech have a list, and other languages get only the language-neutral names ("Home Assistant", "Homestral"). The minute-long cache is kept per language, so assistants in different languages no longer share one list.
+
 ## [0.7.3] - 2026-11-19
 
 ### Fixed
